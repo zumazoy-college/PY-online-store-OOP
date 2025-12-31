@@ -1,0 +1,20 @@
+{
+    "user": [
+        {
+            "date": "2025-02-25",
+            "items": [
+                {
+                    "product_name": "Хлеб",
+                    "quantity": 7,
+                    "cost": 210
+                },
+                {
+                    "product_name": "Лук",
+                    "quantity": 20,
+                    "cost": 400
+                }
+            ],
+            "total_cost": 610
+        }
+    ]
+}

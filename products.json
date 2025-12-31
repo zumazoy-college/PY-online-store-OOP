@@ -1,0 +1,149 @@
+[
+    {
+        "id": 1,
+        "name": "Хлеб",
+        "price": 30,
+        "stock": 100,
+        "description": "Свежий ржаной хлеб"
+    },
+    {
+        "id": 2,
+        "name": "Молоко",
+        "price": 60,
+        "stock": 50,
+        "description": "Молоко 3.2% жирности"
+    },
+    {
+        "id": 3,
+        "name": "Яйца",
+        "price": 80,
+        "stock": 150,
+        "description": "Куриные яйца, 10шт"
+    },
+    {
+        "id": 4,
+        "name": "Сыр",
+        "price": 200,
+        "stock": 30,
+        "description": "Твердый сыр"
+    },
+    {
+        "id": 5,
+        "name": "Колбаса",
+        "price": 250,
+        "stock": 40,
+        "description": "Вареная колбаса"
+    },
+    {
+        "id": 6,
+        "name": "Сахар",
+        "price": 50,
+        "stock": 200,
+        "description": "Сахар-песок"
+    },
+    {
+        "id": 7,
+        "name": "Масло",
+        "price": 150,
+        "stock": 60,
+        "description": "Сливочное масло"
+    },
+    {
+        "id": 8,
+        "name": "Картофель",
+        "price": 40,
+        "stock": 300,
+        "description": "Картофель, 1 кг"
+    },
+    {
+        "id": 9,
+        "name": "Морковь",
+        "price": 30,
+        "stock": 200,
+        "description": "Морковь, 1 кг"
+    },
+    {
+        "id": 10,
+        "name": "Лук",
+        "price": 30.0,
+        "stock": 200,
+        "description": "Лук репчатый, 1 кг"
+    },
+    {
+        "id": 11,
+        "name": "Гречка",
+        "price": 100,
+        "stock": 100,
+        "description": "Крупа гречневая"
+    },
+    {
+        "id": 12,
+        "name": "Рис",
+        "price": 90,
+        "stock": 80,
+        "description": "Рис длиннозерный"
+    },
+    {
+        "id": 13,
+        "name": "Мясо",
+        "price": 350,
+        "stock": 20,
+        "description": "Свинина, 1 кг"
+    },
+    {
+        "id": 14,
+        "name": "Курица",
+        "price": 200,
+        "stock": 30,
+        "description": "Куриное филе, 1 кг"
+    },
+    {
+        "id": 15,
+        "name": "Рыба",
+        "price": 280,
+        "stock": 15,
+        "description": "Свежая рыба, 1 кг"
+    },
+    {
+        "id": 16,
+        "name": "Сок",
+        "price": 70,
+        "stock": 50,
+        "description": "Апельсиновый сок"
+    },
+    {
+        "id": 17,
+        "name": "Вода",
+        "price": 40,
+        "stock": 100,
+        "description": "Бутилированная вода"
+    },
+    {
+        "id": 18,
+        "name": "Чай",
+        "price": 80,
+        "stock": 70,
+        "description": "Черный чай"
+    },
+    {
+        "id": 19,
+        "name": "Кофе",
+        "price": 120,
+        "stock": 60,
+        "description": "Растворимый кофе"
+    },
+    {
+        "id": 20,
+        "name": "Печенье",
+        "price": 60,
+        "stock": 120,
+        "description": "Печенье с шоколадом"
+    },
+    {
+        "id": 21,
+        "name": "123",
+        "price": 1.0,
+        "stock": 1,
+        "description": "djas"
+    }
+]
